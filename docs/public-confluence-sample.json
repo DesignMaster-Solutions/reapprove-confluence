@@ -1,0 +1,6637 @@
+{
+ "summary": {
+  "source": "https://cwiki.apache.org/confluence",
+  "anchor": "2025-12-10",
+  "end": "2026-12-10",
+  "titles": [
+   "release process",
+   "how to release",
+   "release guide",
+   "code of conduct",
+   "security policy",
+   "committer guide",
+   "contributing",
+   "bylaws",
+   "guidelines",
+   "policy",
+   "procedure",
+   "governance"
+  ],
+  "pages": 287,
+  "changedAfterApproval": 25,
+  "edits": 95,
+  "minorEdits": 0,
+  "delay1d": {
+   "reviewAgainComments": 54,
+   "silentFollows": 41
+  },
+  "delay3d": {
+   "reviewAgainComments": 49,
+   "silentFollows": 46
+  },
+  "measuredAt": "2026-12-10T21:23:20.626Z"
+ },
+ "pages": [
+  {
+   "id": "75651",
+   "title": "Release Process",
+   "space": "ROLLER",
+   "url": "https://cwiki.apache.org/confluence/spaces/ROLLER/pages/75651/Release+Process",
+   "versionsTotal": 27,
+   "d1": {
+    "v0": 26,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 26,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "30759381",
+   "title": "Release Process",
+   "space": "KNOX",
+   "url": "https://cwiki.apache.org/confluence/spaces/KNOX/pages/30759381/Release+Process",
+   "versionsTotal": 66,
+   "d1": {
+    "v0": 65,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 65,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "34840886",
+   "title": "Release Process",
+   "space": "KAFKA",
+   "url": "https://cwiki.apache.org/confluence/spaces/KAFKA/pages/34840886/Release+Process",
+   "versionsTotal": 322,
+   "d1": {
+    "v0": 313,
+    "edits": 9,
+    "minor": 0,
+    "reviewAgain": 9,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 313,
+    "edits": 9,
+    "minor": 0,
+    "reviewAgain": 6,
+    "follow": 3,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "59690112",
+   "title": "Release Process",
+   "space": "IGNITE",
+   "url": "https://cwiki.apache.org/confluence/spaces/IGNITE/pages/59690112/Release+Process",
+   "versionsTotal": 148,
+   "d1": {
+    "v0": 133,
+    "edits": 15,
+    "minor": 0,
+    "reviewAgain": 5,
+    "follow": 10,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 133,
+    "edits": 15,
+    "minor": 0,
+    "reviewAgain": 4,
+    "follow": 11,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "311626163",
+   "title": "New Release Process in GitHub",
+   "space": "CONNECTORS",
+   "url": "https://cwiki.apache.org/confluence/spaces/CONNECTORS/pages/311626163/New+Release+Process+in+GitHub",
+   "versionsTotal": 30,
+   "d1": {
+    "v0": 28,
+    "edits": 2,
+    "minor": 0,
+    "reviewAgain": 2,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 28,
+    "edits": 2,
+    "minor": 0,
+    "reviewAgain": 2,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "62686233",
+   "title": "Release Process",
+   "space": "MYNEWT",
+   "url": "https://cwiki.apache.org/confluence/spaces/MYNEWT/pages/62686233/Release+Process",
+   "versionsTotal": 99,
+   "d1": {
+    "v0": 98,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 98,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "177051610",
+   "title": "Release Process for tika-helm",
+   "space": "TIKA",
+   "url": "https://cwiki.apache.org/confluence/spaces/TIKA/pages/177051610/Release+Process+for+tika-helm",
+   "versionsTotal": 21,
+   "d1": {
+    "v0": 20,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 20,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "255070772",
+   "title": "Beginning the release process",
+   "space": "GUAC",
+   "url": "https://cwiki.apache.org/confluence/spaces/GUAC/pages/255070772/Beginning+the+release+process",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 2,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "85478886",
+   "title": "Apache NimBLE release process",
+   "space": "MYNEWT",
+   "url": "https://cwiki.apache.org/confluence/spaces/MYNEWT/pages/85478886/Apache+NimBLE+release+process",
+   "versionsTotal": 11,
+   "d1": {
+    "v0": 10,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 10,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "109454070",
+   "title": "Release Process",
+   "space": "TIKA",
+   "url": "https://cwiki.apache.org/confluence/spaces/TIKA/pages/109454070/Release+Process",
+   "versionsTotal": 31,
+   "d1": {
+    "v0": 31,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 31,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "27849438",
+   "title": "Release Process",
+   "space": "CONNECTORS",
+   "url": "https://cwiki.apache.org/confluence/spaces/CONNECTORS/pages/27849438/Release+Process",
+   "versionsTotal": 18,
+   "d1": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "2853400",
+   "title": "Release Process",
+   "space": "empiredb",
+   "url": "https://cwiki.apache.org/confluence/spaces/empiredb/pages/2853400/Release+Process",
+   "versionsTotal": 144,
+   "d1": {
+    "v0": 144,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 144,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "69408616",
+   "title": "Release Process",
+   "space": "MADLIB",
+   "url": "https://cwiki.apache.org/confluence/spaces/MADLIB/pages/69408616/Release+Process",
+   "versionsTotal": 71,
+   "d1": {
+    "v0": 71,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 71,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "75956493",
+   "title": "Release Process",
+   "space": "GOBBLIN",
+   "url": "https://cwiki.apache.org/confluence/spaces/GOBBLIN/pages/75956493/Release+Process",
+   "versionsTotal": 16,
+   "d1": {
+    "v0": 16,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 16,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "23339205",
+   "title": "Release Process",
+   "space": "TAPESTRY",
+   "url": "https://cwiki.apache.org/confluence/spaces/TAPESTRY/pages/23339205/Release+Process",
+   "versionsTotal": 80,
+   "d1": {
+    "v0": 80,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 80,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "148647894",
+   "title": "Release Process",
+   "space": "STREAMPIPES",
+   "url": "https://cwiki.apache.org/confluence/spaces/STREAMPIPES/pages/148647894/Release+Process",
+   "versionsTotal": 7,
+   "d1": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "103092200",
+   "title": "Release Process",
+   "space": "PINOT",
+   "url": "https://cwiki.apache.org/confluence/spaces/PINOT/pages/103092200/Release+Process",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "27828442",
+   "title": "Release Process",
+   "space": "JENA",
+   "url": "https://cwiki.apache.org/confluence/spaces/JENA/pages/27828442/Release+Process",
+   "versionsTotal": 107,
+   "d1": {
+    "v0": 107,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 107,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "57311453",
+   "title": "Release process",
+   "space": "GEODE",
+   "url": "https://cwiki.apache.org/confluence/spaces/GEODE/pages/57311453/Release+process",
+   "versionsTotal": 5,
+   "d1": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "50418",
+   "title": "Release Process",
+   "space": "DIRxDEV",
+   "url": "https://cwiki.apache.org/confluence/spaces/DIRxDEV/pages/50418/Release+Process",
+   "versionsTotal": 27,
+   "d1": {
+    "v0": 27,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 27,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "21791109",
+   "title": "Release Process",
+   "space": "BeanValidation",
+   "url": "https://cwiki.apache.org/confluence/spaces/BeanValidation/pages/21791109/Release+Process",
+   "versionsTotal": 13,
+   "d1": {
+    "v0": 13,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 13,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "177051223",
+   "title": "Release Process for tika-docker",
+   "space": "TIKA",
+   "url": "https://cwiki.apache.org/confluence/spaces/TIKA/pages/177051223/Release+Process+for+tika-docker",
+   "versionsTotal": 15,
+   "d1": {
+    "v0": 15,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 15,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "75964681",
+   "title": "Log4j 2 Release Process",
+   "space": "LOGGING",
+   "url": "https://cwiki.apache.org/confluence/spaces/LOGGING/pages/75964681/Log4j+2+Release+Process",
+   "versionsTotal": 32,
+   "d1": {
+    "v0": 32,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 32,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "66851636",
+   "title": "Release Management Process",
+   "space": "TC",
+   "url": "https://cwiki.apache.org/confluence/spaces/TC/pages/66851636/Release+Management+Process",
+   "versionsTotal": 60,
+   "d1": {
+    "v0": 60,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 60,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "62697030",
+   "title": "Omid Release process",
+   "space": "OMID",
+   "url": "https://cwiki.apache.org/confluence/spaces/OMID/pages/62697030/Omid+Release+process",
+   "versionsTotal": 22,
+   "d1": {
+    "v0": 22,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 22,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "73632807",
+   "title": "OpenWhisk Release Process",
+   "space": "OPENWHISK",
+   "url": "https://cwiki.apache.org/confluence/spaces/OPENWHISK/pages/73632807/OpenWhisk+Release+Process",
+   "versionsTotal": 11,
+   "d1": {
+    "v0": 11,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 11,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "82511",
+   "title": "OpenEJB Release Process",
+   "space": "OPENEJB",
+   "url": "https://cwiki.apache.org/confluence/spaces/OPENEJB/pages/82511/OpenEJB+Release+Process",
+   "versionsTotal": 4,
+   "d1": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "78268",
+   "title": "Geronimo Component Release Process",
+   "space": "GMOxPMGT",
+   "url": "https://cwiki.apache.org/confluence/spaces/GMOxPMGT/pages/78268/Geronimo+Component+Release+Process",
+   "versionsTotal": 46,
+   "d1": {
+    "v0": 46,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 46,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "106767",
+   "title": "M4 Release Process Notes",
+   "space": "qpid",
+   "url": "https://cwiki.apache.org/confluence/spaces/qpid/pages/106767/M4+Release+Process+Notes",
+   "versionsTotal": 8,
+   "d1": {
+    "v0": 8,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 8,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "93168",
+   "title": "Geronimo Server Release Process",
+   "space": "GMOxPMGT",
+   "url": "https://cwiki.apache.org/confluence/spaces/GMOxPMGT/pages/93168/Geronimo+Server+Release+Process",
+   "versionsTotal": 23,
+   "d1": {
+    "v0": 23,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 23,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "120544",
+   "title": "Geronimo Release Process",
+   "space": "GMOxPMGT",
+   "url": "https://cwiki.apache.org/confluence/spaces/GMOxPMGT/pages/120544/Geronimo+Release+Process",
+   "versionsTotal": 207,
+   "d1": {
+    "v0": 207,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 207,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "9798443",
+   "title": "Maven Release Process",
+   "space": "MAVENOLD",
+   "url": "https://cwiki.apache.org/confluence/spaces/MAVENOLD/pages/9798443/Maven+Release+Process",
+   "versionsTotal": 6,
+   "d1": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "95654100",
+   "title": "Log4j Kotlin API Release Process",
+   "space": "LOGGING",
+   "url": "https://cwiki.apache.org/confluence/spaces/LOGGING/pages/95654100/Log4j+Kotlin+API+Release+Process",
+   "versionsTotal": 13,
+   "d1": {
+    "v0": 13,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 13,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "75979931",
+   "title": "Log4j Scala API Release Process",
+   "space": "LOGGING",
+   "url": "https://cwiki.apache.org/confluence/spaces/LOGGING/pages/75979931/Log4j+Scala+API+Release+Process",
+   "versionsTotal": 10,
+   "d1": {
+    "v0": 10,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 10,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "27851236",
+   "title": "Geronimo 3.0.x Release Process",
+   "space": "GMOxPMGT",
+   "url": "https://cwiki.apache.org/confluence/spaces/GMOxPMGT/pages/27851236/Geronimo+3.0.x+Release+Process",
+   "versionsTotal": 10,
+   "d1": {
+    "v0": 10,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 10,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "63893",
+   "title": "Geronimo Eclipse Plugin Release Process",
+   "space": "GMOxPMGT",
+   "url": "https://cwiki.apache.org/confluence/spaces/GMOxPMGT/pages/63893/Geronimo+Eclipse+Plugin+Release+Process",
+   "versionsTotal": 176,
+   "d1": {
+    "v0": 176,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 176,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "24188307",
+   "title": "Geronimo 2.1.x Release Process",
+   "space": "GMOxPMGT",
+   "url": "https://cwiki.apache.org/confluence/spaces/GMOxPMGT/pages/24188307/Geronimo+2.1.x+Release+Process",
+   "versionsTotal": 20,
+   "d1": {
+    "v0": 20,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 20,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "117729",
+   "title": "A Release Process Based On Ivy",
+   "space": "IVY",
+   "url": "https://cwiki.apache.org/confluence/spaces/IVY/pages/117729/A+Release+Process+Based+On+Ivy",
+   "versionsTotal": 4,
+   "d1": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "177046019",
+   "title": "IEP-69: The evolutionary release process",
+   "space": "IGNITE",
+   "url": "https://cwiki.apache.org/confluence/spaces/IGNITE/pages/177046019/IEP-69+The+evolutionary+release+process",
+   "versionsTotal": 5,
+   "d1": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "49578458",
+   "title": "A guide to the Apache Flex release process",
+   "space": "FLEX",
+   "url": "https://cwiki.apache.org/confluence/spaces/FLEX/pages/49578458/A+guide+to+the+Apache+Flex+release+process",
+   "versionsTotal": 24,
+   "d1": {
+    "v0": 24,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 24,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "118166687",
+   "title": "[WIP] SDKHarness Container Image Release Process",
+   "space": "BEAM",
+   "url": "https://cwiki.apache.org/confluence/spaces/BEAM/pages/118166687/WIP+SDKHarness+Container+Image+Release+Process",
+   "versionsTotal": 56,
+   "d1": {
+    "v0": 56,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 56,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "23335114",
+   "title": "Apache Nexus Release Process (1.2.x-2.1.x)",
+   "space": "openjpa",
+   "url": "https://cwiki.apache.org/confluence/spaces/openjpa/pages/23335114/Apache+Nexus+Release+Process+1.2.x-2.1.x",
+   "versionsTotal": 33,
+   "d1": {
+    "v0": 33,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 33,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "33295580",
+   "title": "Proposal for CouchDB automated release process documentation - Yashin Mehaboobe",
+   "space": "COMDEV",
+   "url": "https://cwiki.apache.org/confluence/spaces/COMDEV/pages/33295580/Proposal+for+CouchDB+automated+release+process+documentation+-+Yashin+Mehaboobe",
+   "versionsTotal": 7,
+   "d1": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "109457429",
+   "title": "Release Processes",
+   "space": "FLAGON",
+   "url": "https://cwiki.apache.org/confluence/spaces/FLAGON/pages/109457429/Release+Processes",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "89071792",
+   "title": "Release Processes",
+   "space": "SENSSOFT",
+   "url": "https://cwiki.apache.org/confluence/spaces/SENSSOFT/pages/89071792/Release+Processes",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "74685976",
+   "title": "Release Processes",
+   "space": "qpid",
+   "url": "https://cwiki.apache.org/confluence/spaces/qpid/pages/74685976/Release+Processes",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "65869538",
+   "title": "How to Release",
+   "space": "IMPALA",
+   "url": "https://cwiki.apache.org/confluence/spaces/IMPALA/pages/65869538/How+to+Release",
+   "versionsTotal": 125,
+   "d1": {
+    "v0": 121,
+    "edits": 4,
+    "minor": 0,
+    "reviewAgain": 4,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 121,
+    "edits": 4,
+    "minor": 0,
+    "reviewAgain": 4,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "27849974",
+   "title": "How to release",
+   "space": "BIGTOP",
+   "url": "https://cwiki.apache.org/confluence/spaces/BIGTOP/pages/27849974/How+to+release",
+   "versionsTotal": 170,
+   "d1": {
+    "v0": 168,
+    "edits": 2,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 1,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 168,
+    "edits": 2,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 1,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "21791991",
+   "title": "How To Release",
+   "space": "AVRO",
+   "url": "https://cwiki.apache.org/confluence/spaces/AVRO/pages/21791991/How+To+Release",
+   "versionsTotal": 110,
+   "d1": {
+    "v0": 110,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 110,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "67640333",
+   "title": "How to Release Apache Fineract",
+   "space": "FINERACT",
+   "url": "https://cwiki.apache.org/confluence/spaces/FINERACT/pages/67640333/How+to+Release+Apache+Fineract",
+   "versionsTotal": 73,
+   "d1": {
+    "v0": 73,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 73,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "27824742",
+   "title": "How to Release",
+   "space": "FLUME",
+   "url": "https://cwiki.apache.org/confluence/spaces/FLUME/pages/27824742/How+to+Release",
+   "versionsTotal": 60,
+   "d1": {
+    "v0": 60,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 60,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "148645768",
+   "title": "How to release",
+   "space": "IOTDB",
+   "url": "https://cwiki.apache.org/confluence/spaces/IOTDB/pages/148645768/How+to+release",
+   "versionsTotal": 9,
+   "d1": {
+    "v0": 9,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 9,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "89066782",
+   "title": "How to Verify Release Candidates",
+   "space": "ARROW",
+   "url": "https://cwiki.apache.org/confluence/spaces/ARROW/pages/89066782/How+to+Verify+Release+Candidates",
+   "versionsTotal": 25,
+   "d1": {
+    "v0": 25,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 25,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "65874981",
+   "title": "How to Cook a Release",
+   "space": "OOOUSERS",
+   "url": "https://cwiki.apache.org/confluence/spaces/OOOUSERS/pages/65874981/How+to+Cook+a+Release",
+   "versionsTotal": 65,
+   "d1": {
+    "v0": 65,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 65,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "62691335",
+   "title": "How To Release Rya",
+   "space": "RYA",
+   "url": "https://cwiki.apache.org/confluence/spaces/RYA/pages/62691335/How+To+Release+Rya",
+   "versionsTotal": 64,
+   "d1": {
+    "v0": 64,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 64,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "120729891",
+   "title": "Chukwa How To Release",
+   "space": "HADOOP2",
+   "url": "https://cwiki.apache.org/confluence/spaces/HADOOP2/pages/120729891/Chukwa+How+To+Release",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "113707880",
+   "title": "How to prepare a release",
+   "space": "SINGA",
+   "url": "https://cwiki.apache.org/confluence/spaces/SINGA/pages/113707880/How+to+prepare+a+release",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "27833846",
+   "title": "Archived - How to Release",
+   "space": "FLUME",
+   "url": "https://cwiki.apache.org/confluence/spaces/FLUME/pages/27833846/Archived+-+How+to+Release",
+   "versionsTotal": 11,
+   "d1": {
+    "v0": 11,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 11,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "181307013",
+   "title": "How To Release Hadoop-Thirdparty",
+   "space": "HADOOP2",
+   "url": "https://cwiki.apache.org/confluence/spaces/HADOOP2/pages/181307013/How+To+Release+Hadoop-Thirdparty",
+   "versionsTotal": 6,
+   "d1": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "47385230",
+   "title": "How To Verify A Release",
+   "space": "PARQUET",
+   "url": "https://cwiki.apache.org/confluence/spaces/PARQUET/pages/47385230/How+To+Verify+A+Release",
+   "versionsTotal": 6,
+   "d1": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "89069712",
+   "title": "How to release OpenWhisk under Apache as incubator project",
+   "space": "OPENWHISK",
+   "url": "https://cwiki.apache.org/confluence/spaces/OPENWHISK/pages/89069712/How+to+release+OpenWhisk+under+Apache+as+incubator+project",
+   "versionsTotal": 6,
+   "d1": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "62685919",
+   "title": "2016-03 How to Review a Release and Vote",
+   "space": "TAVERNADEV",
+   "url": "https://cwiki.apache.org/confluence/spaces/TAVERNADEV/pages/62685919/2016-03+How+to+Review+a+Release+and+Vote",
+   "versionsTotal": 61,
+   "d1": {
+    "v0": 61,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 61,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "62685964",
+   "title": "2016-03 Details: How to Review a Release",
+   "space": "TAVERNADEV",
+   "url": "https://cwiki.apache.org/confluence/spaces/TAVERNADEV/pages/62685964/2016-03+Details+How+to+Review+a+Release",
+   "versionsTotal": 89,
+   "d1": {
+    "v0": 89,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 89,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "89069717",
+   "title": "How to verify the release checklist and vote on OpenWhisk modules under Apache",
+   "space": "OPENWHISK",
+   "url": "https://cwiki.apache.org/confluence/spaces/OPENWHISK/pages/89069717/How+to+verify+the+release+checklist+and+vote+on+OpenWhisk+modules+under+Apache",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "48203381",
+   "title": "Release Management Guide for OFBiz",
+   "space": "OFBIZ",
+   "url": "https://cwiki.apache.org/confluence/spaces/OFBIZ/pages/48203381/Release+Management+Guide+for+OFBiz",
+   "versionsTotal": 70,
+   "d1": {
+    "v0": 66,
+    "edits": 4,
+    "minor": 0,
+    "reviewAgain": 3,
+    "follow": 1,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 66,
+    "edits": 4,
+    "minor": 0,
+    "reviewAgain": 3,
+    "follow": 1,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "173087303",
+   "title": "NiFi MiNiFi C++ Release Helper Guide",
+   "space": "MINIFI",
+   "url": "https://cwiki.apache.org/confluence/spaces/MINIFI/pages/173087303/NiFi+MiNiFi+C+Release+Helper+Guide",
+   "versionsTotal": 36,
+   "d1": {
+    "v0": 17,
+    "edits": 19,
+    "minor": 0,
+    "reviewAgain": 4,
+    "follow": 15,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 17,
+    "edits": 19,
+    "minor": 0,
+    "reviewAgain": 3,
+    "follow": 16,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "158868639",
+   "title": "Apache ECharts Release Guide",
+   "space": "ECHARTS",
+   "url": "https://cwiki.apache.org/confluence/spaces/ECHARTS/pages/158868639/Apache+ECharts+Release+Guide",
+   "versionsTotal": 131,
+   "d1": {
+    "v0": 130,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 130,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "165222490",
+   "title": "Release guide (for Release Manager)",
+   "space": "PEGASUS",
+   "url": "https://cwiki.apache.org/confluence/spaces/PEGASUS/pages/165222490/Release+guide+for+Release+Manager",
+   "versionsTotal": 13,
+   "d1": {
+    "v0": 13,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 13,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "184617942",
+   "title": "OFBiz Tutorial - A Beginners Development Guide for Release 18.12 and Release 22.01 and Release 24.09",
+   "space": "OFBIZ",
+   "url": "https://cwiki.apache.org/confluence/spaces/OFBIZ/pages/184617942/OFBiz+Tutorial+-+A+Beginners+Development+Guide+for+Release+18.12+and+Release+22.01+and+Release+24.09",
+   "versionsTotal": 59,
+   "d1": {
+    "v0": 56,
+    "edits": 3,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 2,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 56,
+    "edits": 3,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 2,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "68287",
+   "title": "Release Guide",
+   "space": "CAMEL",
+   "url": "https://cwiki.apache.org/confluence/spaces/CAMEL/pages/68287/Release+Guide",
+   "versionsTotal": 117,
+   "d1": {
+    "v0": 117,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 117,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "22872260",
+   "title": "Release Guide",
+   "space": "KARAF",
+   "url": "https://cwiki.apache.org/confluence/spaces/KARAF/pages/22872260/Release+Guide",
+   "versionsTotal": 14,
+   "d1": {
+    "v0": 14,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 14,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "39076",
+   "title": "Release Guide",
+   "space": "SM",
+   "url": "https://cwiki.apache.org/confluence/spaces/SM/pages/39076/Release+Guide",
+   "versionsTotal": 36,
+   "d1": {
+    "v0": 36,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 36,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "69406219",
+   "title": "OFBiz Tutorial - A Beginners Development Guide for Release 13.07, Release 14.12 and Release 15.12",
+   "space": "OFBIZ",
+   "url": "https://cwiki.apache.org/confluence/spaces/OFBIZ/pages/69406219/OFBiz+Tutorial+-+A+Beginners+Development+Guide+for+Release+13.07+Release+14.12+and+Release+15.12",
+   "versionsTotal": 10,
+   "d1": {
+    "v0": 10,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 10,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "87298036",
+   "title": "Release Management Guide",
+   "space": "ARROW",
+   "url": "https://cwiki.apache.org/confluence/spaces/ARROW/pages/87298036/Release+Management+Guide",
+   "versionsTotal": 183,
+   "d1": {
+    "v0": 183,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 183,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "155749412",
+   "title": "Apache Hudi - Release Guide",
+   "space": "HUDI",
+   "url": "https://cwiki.apache.org/confluence/spaces/HUDI/pages/155749412/Apache+Hudi+-+Release+Guide",
+   "versionsTotal": 58,
+   "d1": {
+    "v0": 58,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 58,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "74686743",
+   "title": "Chainsaw Release Guide",
+   "space": "LOGGING",
+   "url": "https://cwiki.apache.org/confluence/spaces/LOGGING/pages/74686743/Chainsaw+Release+Guide",
+   "versionsTotal": 11,
+   "d1": {
+    "v0": 11,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 11,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "29687865",
+   "title": "The SDK Release Manager's Guide",
+   "space": "FLEX",
+   "url": "https://cwiki.apache.org/confluence/spaces/FLEX/pages/29687865/The+SDK+Release+Manager+s+Guide",
+   "versionsTotal": 90,
+   "d1": {
+    "v0": 90,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 90,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "75976379",
+   "title": "Logging Parent POM Release Guide",
+   "space": "LOGGING",
+   "url": "https://cwiki.apache.org/confluence/spaces/LOGGING/pages/75976379/Logging+Parent+POM+Release+Guide",
+   "versionsTotal": 7,
+   "d1": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "173085377",
+   "title": "A Spiritual Guide to being an Ozone Release Manager",
+   "space": "OZONE",
+   "url": "https://cwiki.apache.org/confluence/spaces/OZONE/pages/173085377/A+Spiritual+Guide+to+being+an+Ozone+Release+Manager",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "135859726",
+   "title": "Apache Hudi - Release Guide (Pre Graduation)",
+   "space": "HUDI",
+   "url": "https://cwiki.apache.org/confluence/spaces/HUDI/pages/135859726/Apache+Hudi+-+Release+Guide+Pre+Graduation",
+   "versionsTotal": 18,
+   "d1": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "115509269",
+   "title": "(moved) A Spiritual Guide to being an Ozone Release Manager",
+   "space": "HADOOP",
+   "url": "https://cwiki.apache.org/confluence/spaces/HADOOP/pages/115509269/moved+A+Spiritual+Guide+to+being+an+Ozone+Release+Manager",
+   "versionsTotal": 6,
+   "d1": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "55249",
+   "title": "Guide to Directory Releases",
+   "space": "DIRxDEV",
+   "url": "https://cwiki.apache.org/confluence/spaces/DIRxDEV/pages/55249/Guide+to+Directory+Releases",
+   "versionsTotal": 31,
+   "d1": {
+    "v0": 31,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 31,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "57311455",
+   "title": "Code of Conduct",
+   "space": "GEODE",
+   "url": "https://cwiki.apache.org/confluence/spaces/GEODE/pages/57311455/Code+of+Conduct",
+   "versionsTotal": 6,
+   "d1": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "46633068",
+   "title": "Code of Conduct",
+   "space": "COUCHDB",
+   "url": "https://cwiki.apache.org/confluence/spaces/COUCHDB/pages/46633068/Code+of+Conduct",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "61330382",
+   "title": "Committer Guide",
+   "space": "ZEPPELIN",
+   "url": "https://cwiki.apache.org/confluence/spaces/ZEPPELIN/pages/61330382/Committer+Guide",
+   "versionsTotal": 15,
+   "d1": {
+    "v0": 15,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 15,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "47383727",
+   "title": "Committer Guide",
+   "space": "TEZ",
+   "url": "https://cwiki.apache.org/confluence/spaces/TEZ/pages/47383727/Committer+Guide",
+   "versionsTotal": 27,
+   "d1": {
+    "v0": 27,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 27,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "66852059",
+   "title": "Committer Guide",
+   "space": "BOOKKEEPER",
+   "url": "https://cwiki.apache.org/confluence/spaces/BOOKKEEPER/pages/66852059/Committer+Guide",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "65147177",
+   "title": "Committer Guide",
+   "space": "DL",
+   "url": "https://cwiki.apache.org/confluence/spaces/DL/pages/65147177/Committer+Guide",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "135860449",
+   "title": "Committer On-boarding Guide",
+   "space": "HUDI",
+   "url": "https://cwiki.apache.org/confluence/spaces/HUDI/pages/135860449/Committer+On-boarding+Guide",
+   "versionsTotal": 5,
+   "d1": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "62696156",
+   "title": "Committers' Guide [ARCHIVED]",
+   "space": "AIRFLOW",
+   "url": "https://cwiki.apache.org/confluence/spaces/AIRFLOW/pages/62696156/Committers+Guide+ARCHIVED",
+   "versionsTotal": 21,
+   "d1": {
+    "v0": 21,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 21,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "95655598",
+   "title": "Guide for Committers and Project Maintainers",
+   "space": "ARROW",
+   "url": "https://cwiki.apache.org/confluence/spaces/ARROW/pages/95655598/Guide+for+Committers+and+Project+Maintainers",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "27823287",
+   "title": "MyFaces Committer and PMC Guide",
+   "space": "MYFACES",
+   "url": "https://cwiki.apache.org/confluence/spaces/MYFACES/pages/27823287/MyFaces+Committer+and+PMC+Guide",
+   "versionsTotal": 201,
+   "d1": {
+    "v0": 201,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 201,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "72666",
+   "title": "How to contribute to Roller",
+   "space": "ROLLER",
+   "url": "https://cwiki.apache.org/confluence/spaces/ROLLER/pages/72666/How+to+contribute+to+Roller",
+   "versionsTotal": 41,
+   "d1": {
+    "v0": 40,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 40,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "103094318",
+   "title": "GETTING INVOLVED (commit, contribute)",
+   "space": "FINERACT",
+   "url": "https://cwiki.apache.org/confluence/spaces/FINERACT/pages/103094318/GETTING+INVOLVED+commit+contribute",
+   "versionsTotal": 14,
+   "d1": {
+    "v0": 12,
+    "edits": 2,
+    "minor": 0,
+    "reviewAgain": 2,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 12,
+    "edits": 2,
+    "minor": 0,
+    "reviewAgain": 2,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "199539517",
+   "title": "Contribute",
+   "space": "STREAMPIPES",
+   "url": "https://cwiki.apache.org/confluence/spaces/STREAMPIPES/pages/199539517/Contribute",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "25201876",
+   "title": "Contribute",
+   "space": "SHIRO",
+   "url": "https://cwiki.apache.org/confluence/spaces/SHIRO/pages/25201876/Contribute",
+   "versionsTotal": 5,
+   "d1": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "101910",
+   "title": "Contribute",
+   "space": "directory",
+   "url": "https://cwiki.apache.org/confluence/spaces/directory/pages/101910/Contribute",
+   "versionsTotal": 8,
+   "d1": {
+    "v0": 8,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 8,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "177047163",
+   "title": "How to Contribute",
+   "space": "IGNITE",
+   "url": "https://cwiki.apache.org/confluence/spaces/IGNITE/pages/177047163/How+to+Contribute",
+   "versionsTotal": 24,
+   "d1": {
+    "v0": 24,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 24,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "34018732",
+   "title": "How to Contribute",
+   "space": "BIGTOP",
+   "url": "https://cwiki.apache.org/confluence/spaces/BIGTOP/pages/34018732/How+to+Contribute",
+   "versionsTotal": 18,
+   "d1": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "27822921",
+   "title": "How to Contribute",
+   "space": "FLUME",
+   "url": "https://cwiki.apache.org/confluence/spaces/FLUME/pages/27822921/How+to+Contribute",
+   "versionsTotal": 30,
+   "d1": {
+    "v0": 30,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 30,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "45876403",
+   "title": "Contribute to Airavata",
+   "space": "AIRAVATA",
+   "url": "https://cwiki.apache.org/confluence/spaces/AIRAVATA/pages/45876403/Contribute+to+Airavata",
+   "versionsTotal": 4,
+   "d1": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "56068344",
+   "title": "How to Contribute",
+   "space": "GEODE",
+   "url": "https://cwiki.apache.org/confluence/spaces/GEODE/pages/56068344/How+to+Contribute",
+   "versionsTotal": 18,
+   "d1": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "38569675",
+   "title": "How to Contribute",
+   "space": "AMBARI",
+   "url": "https://cwiki.apache.org/confluence/spaces/AMBARI/pages/38569675/How+to+Contribute",
+   "versionsTotal": 37,
+   "d1": {
+    "v0": 37,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 37,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "63450",
+   "title": "How to contribute",
+   "space": "OPENEJB",
+   "url": "https://cwiki.apache.org/confluence/spaces/OPENEJB/pages/63450/How+to+contribute",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "70255755",
+   "title": "How To Contribute",
+   "space": "HADOOP",
+   "url": "https://cwiki.apache.org/confluence/spaces/HADOOP/pages/70255755/How+To+Contribute",
+   "versionsTotal": 22,
+   "d1": {
+    "v0": 22,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 22,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "21791803",
+   "title": "How To Contribute",
+   "space": "AVRO",
+   "url": "https://cwiki.apache.org/confluence/spaces/AVRO/pages/21791803/How+To+Contribute",
+   "versionsTotal": 20,
+   "d1": {
+    "v0": 20,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 20,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "55151244",
+   "title": "Want to Contribute to Apache Ranger?",
+   "space": "RANGER",
+   "url": "https://cwiki.apache.org/confluence/spaces/RANGER/pages/55151244/Want+to+Contribute+to+Apache+Ranger",
+   "versionsTotal": 27,
+   "d1": {
+    "v0": 27,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 27,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "38572127",
+   "title": "How to Contribute to Tez",
+   "space": "TEZ",
+   "url": "https://cwiki.apache.org/confluence/spaces/TEZ/pages/38572127/How+to+Contribute+to+Tez",
+   "versionsTotal": 21,
+   "d1": {
+    "v0": 21,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 21,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "199539081",
+   "title": "How to Contribute Code",
+   "space": "IOTDB",
+   "url": "https://cwiki.apache.org/confluence/spaces/IOTDB/pages/199539081/How+to+Contribute+Code",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "57905110",
+   "title": "How to Contribute OLD",
+   "space": "IGNITE",
+   "url": "https://cwiki.apache.org/confluence/spaces/IGNITE/pages/57905110/How+to+Contribute+OLD",
+   "versionsTotal": 127,
+   "d1": {
+    "v0": 127,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 127,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "158868198",
+   "title": "How to contribute wiki",
+   "space": "KYLIN",
+   "url": "https://cwiki.apache.org/confluence/spaces/KYLIN/pages/158868198/How+to+contribute+wiki",
+   "versionsTotal": 9,
+   "d1": {
+    "v0": 9,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 9,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "120729889",
+   "title": "Chukwa How To Contribute",
+   "space": "HADOOP2",
+   "url": "https://cwiki.apache.org/confluence/spaces/HADOOP2/pages/120729889/Chukwa+How+To+Contribute",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "30759883",
+   "title": "Old How to contribute",
+   "space": "LUCENE",
+   "url": "https://cwiki.apache.org/confluence/spaces/LUCENE/pages/30759883/Old+How+to+contribute",
+   "versionsTotal": 4,
+   "d1": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "113708028",
+   "title": "How to Contribute to SINGA",
+   "space": "SINGA",
+   "url": "https://cwiki.apache.org/confluence/spaces/SINGA/pages/113708028/How+to+Contribute+to+SINGA",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "113708031",
+   "title": "How to Contribute Code",
+   "space": "SINGA",
+   "url": "https://cwiki.apache.org/confluence/spaces/SINGA/pages/113708031/How+to+Contribute+Code",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "27667",
+   "title": "How to contribute documentation to the Wiki",
+   "space": "WICKET",
+   "url": "https://cwiki.apache.org/confluence/spaces/WICKET/pages/27667/How+to+contribute+documentation+to+the+Wiki",
+   "versionsTotal": 6,
+   "d1": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "75508",
+   "title": "How to contribute to the project's documentation",
+   "space": "geronimo",
+   "url": "https://cwiki.apache.org/confluence/spaces/geronimo/pages/75508/How+to+contribute+to+the+project+s+documentation",
+   "versionsTotal": 6,
+   "d1": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "48201889",
+   "title": "Contribute to TEZ-UI",
+   "space": "TEZ",
+   "url": "https://cwiki.apache.org/confluence/spaces/TEZ/pages/48201889/Contribute+to+TEZ-UI",
+   "versionsTotal": 5,
+   "d1": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "40505491",
+   "title": "How to Contribute to Ambari Wiki",
+   "space": "AMBARI",
+   "url": "https://cwiki.apache.org/confluence/spaces/AMBARI/pages/40505491/How+to+Contribute+to+Ambari+Wiki",
+   "versionsTotal": 4,
+   "d1": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "7772",
+   "title": "How to prepare and contribute patches",
+   "space": "GMOxDEV",
+   "url": "https://cwiki.apache.org/confluence/spaces/GMOxDEV/pages/7772/How+to+prepare+and+contribute+patches",
+   "versionsTotal": 4,
+   "d1": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "27848094",
+   "title": "Archived - How to Contribute",
+   "space": "FLUME",
+   "url": "https://cwiki.apache.org/confluence/spaces/FLUME/pages/27848094/Archived+-+How+to+Contribute",
+   "versionsTotal": 4,
+   "d1": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "73634433",
+   "title": "Website rya.apache.org, how to contribute and publish",
+   "space": "RYA",
+   "url": "https://cwiki.apache.org/confluence/spaces/RYA/pages/73634433/Website+rya.apache.org+how+to+contribute+and+publish",
+   "versionsTotal": 12,
+   "d1": {
+    "v0": 12,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 12,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "7540",
+   "title": "I'd like to find out more about the project and possibly contribute. What do I do next?",
+   "space": "GMOxKB",
+   "url": "https://cwiki.apache.org/confluence/spaces/GMOxKB/pages/7540/I+d+like+to+find+out+more+about+the+project+and+possibly+contribute.+What+do+I+do+next",
+   "versionsTotal": 191,
+   "d1": {
+    "v0": 191,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 191,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "65147115",
+   "title": "Contributing to Impala",
+   "space": "IMPALA",
+   "url": "https://cwiki.apache.org/confluence/spaces/IMPALA/pages/65147115/Contributing+to+Impala",
+   "versionsTotal": 34,
+   "d1": {
+    "v0": 32,
+    "edits": 2,
+    "minor": 0,
+    "reviewAgain": 2,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 32,
+    "edits": 2,
+    "minor": 0,
+    "reviewAgain": 2,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "59689925",
+   "title": "Contributing Code Changes",
+   "space": "KAFKA",
+   "url": "https://cwiki.apache.org/confluence/spaces/KAFKA/pages/59689925/Contributing+Code+Changes",
+   "versionsTotal": 41,
+   "d1": {
+    "v0": 39,
+    "edits": 2,
+    "minor": 0,
+    "reviewAgain": 2,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 39,
+    "edits": 2,
+    "minor": 0,
+    "reviewAgain": 2,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "24193313",
+   "title": "contributing",
+   "space": "SANTUARIO",
+   "url": "https://cwiki.apache.org/confluence/spaces/SANTUARIO/pages/24193313/contributing",
+   "versionsTotal": 6,
+   "d1": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "134745283",
+   "title": "Contributing",
+   "space": "LUCENE",
+   "url": "https://cwiki.apache.org/confluence/spaces/LUCENE/pages/134745283/Contributing",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "120735938",
+   "title": "Contributing",
+   "space": "LOGGINGLOG4PHP",
+   "url": "https://cwiki.apache.org/confluence/spaces/LOGGINGLOG4PHP/pages/120735938/Contributing",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "115522270",
+   "title": "Contributing",
+   "space": "HTTPD",
+   "url": "https://cwiki.apache.org/confluence/spaces/HTTPD/pages/115522270/Contributing",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "115512032",
+   "title": "Contributed",
+   "space": "NUTCH",
+   "url": "https://cwiki.apache.org/confluence/spaces/NUTCH/pages/115512032/Contributed",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "53835",
+   "title": "Contributing",
+   "space": "CAMEL",
+   "url": "https://cwiki.apache.org/confluence/spaces/CAMEL/pages/53835/Contributing",
+   "versionsTotal": 42,
+   "d1": {
+    "v0": 42,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 42,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "69409929",
+   "title": "Contributing",
+   "space": "BIGTOP",
+   "url": "https://cwiki.apache.org/confluence/spaces/BIGTOP/pages/69409929/Contributing",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "82790",
+   "title": "Contributing",
+   "space": "FELIX",
+   "url": "https://cwiki.apache.org/confluence/spaces/FELIX/pages/82790/Contributing",
+   "versionsTotal": 14,
+   "d1": {
+    "v0": 14,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 14,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "30745005",
+   "title": "Contributing",
+   "space": "CLOUDSTACK",
+   "url": "https://cwiki.apache.org/confluence/spaces/CLOUDSTACK/pages/30745005/Contributing",
+   "versionsTotal": 4,
+   "d1": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "39621743",
+   "title": "Contributing",
+   "space": "COUCHDB",
+   "url": "https://cwiki.apache.org/confluence/spaces/COUCHDB/pages/39621743/Contributing",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "35630",
+   "title": "Contributing",
+   "space": "XB",
+   "url": "https://cwiki.apache.org/confluence/spaces/XB/pages/35630/Contributing",
+   "versionsTotal": 8,
+   "d1": {
+    "v0": 8,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 8,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "39061",
+   "title": "Contributing",
+   "space": "SM",
+   "url": "https://cwiki.apache.org/confluence/spaces/SM/pages/39061/Contributing",
+   "versionsTotal": 38,
+   "d1": {
+    "v0": 38,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 38,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "22872262",
+   "title": "Contributing",
+   "space": "KARAF",
+   "url": "https://cwiki.apache.org/confluence/spaces/KARAF/pages/22872262/Contributing",
+   "versionsTotal": 9,
+   "d1": {
+    "v0": 9,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 9,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "69409796",
+   "title": "Contributing to Apache Mynewt",
+   "space": "MYNEWT",
+   "url": "https://cwiki.apache.org/confluence/spaces/MYNEWT/pages/69409796/Contributing+to+Apache+Mynewt",
+   "versionsTotal": 5,
+   "d1": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "127405674",
+   "title": "Contributing to Ozone",
+   "space": "OZONE",
+   "url": "https://cwiki.apache.org/confluence/spaces/OZONE/pages/127405674/Contributing+to+Ozone",
+   "versionsTotal": 16,
+   "d1": {
+    "v0": 16,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 16,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "61329163",
+   "title": "Contributing to Rya",
+   "space": "RYA",
+   "url": "https://cwiki.apache.org/confluence/spaces/RYA/pages/61329163/Contributing+to+Rya",
+   "versionsTotal": 26,
+   "d1": {
+    "v0": 26,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 26,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "120731439",
+   "title": "Contributing Patches",
+   "space": "MYFACES2",
+   "url": "https://cwiki.apache.org/confluence/spaces/MYFACES2/pages/120731439/Contributing+Patches",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "125309897",
+   "title": "Ideas for Bylaw changes",
+   "space": "FLINK",
+   "url": "https://cwiki.apache.org/confluence/spaces/FLINK/pages/125309897/Ideas+for+Bylaw+changes",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "34019842",
+   "title": "Bylaws",
+   "space": "KAFKA",
+   "url": "https://cwiki.apache.org/confluence/spaces/KAFKA/pages/34019842/Bylaws",
+   "versionsTotal": 16,
+   "d1": {
+    "v0": 16,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 16,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "25198878",
+   "title": "Bylaws",
+   "space": "AXIS",
+   "url": "https://cwiki.apache.org/confluence/spaces/AXIS/pages/25198878/Bylaws",
+   "versionsTotal": 5,
+   "d1": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "120731026",
+   "title": "Flink Bylaws",
+   "space": "FLINK",
+   "url": "https://cwiki.apache.org/confluence/spaces/FLINK/pages/120731026/Flink+Bylaws",
+   "versionsTotal": 21,
+   "d1": {
+    "v0": 21,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 21,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "30745842",
+   "title": "Apache CloudStack Project Bylaws",
+   "space": "CLOUDSTACK",
+   "url": "https://cwiki.apache.org/confluence/spaces/CLOUDSTACK/pages/30745842/Apache+CloudStack+Project+Bylaws",
+   "versionsTotal": 10,
+   "d1": {
+    "v0": 10,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 10,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "240883967",
+   "title": "KIP-906: Tools migration guidelines",
+   "space": "KAFKA",
+   "url": "https://cwiki.apache.org/confluence/spaces/KAFKA/pages/240883967/KIP-906+Tools+migration+guidelines",
+   "versionsTotal": 10,
+   "d1": {
+    "v0": 9,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 9,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "199528731",
+   "title": "Commit Process Guidelines",
+   "space": "SOLR",
+   "url": "https://cwiki.apache.org/confluence/spaces/SOLR/pages/199528731/Commit+Process+Guidelines",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 1,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "34834174",
+   "title": "Guidelines",
+   "space": "FLEX",
+   "url": "https://cwiki.apache.org/confluence/spaces/FLEX/pages/34834174/Guidelines",
+   "versionsTotal": 56,
+   "d1": {
+    "v0": 56,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 56,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "44303175",
+   "title": "Code Submission and Review Guidelines",
+   "space": "CLOUDSTACK",
+   "url": "https://cwiki.apache.org/confluence/spaces/CLOUDSTACK/pages/44303175/Code+Submission+and+Review+Guidelines",
+   "versionsTotal": 5,
+   "d1": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "75966239",
+   "title": "Code Style Guidelines",
+   "space": "DAFFODIL",
+   "url": "https://cwiki.apache.org/confluence/spaces/DAFFODIL/pages/75966239/Code+Style+Guidelines",
+   "versionsTotal": 10,
+   "d1": {
+    "v0": 10,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 10,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "145722887",
+   "title": "Coding guidelines",
+   "space": "RANGER",
+   "url": "https://cwiki.apache.org/confluence/spaces/RANGER/pages/145722887/Coding+guidelines",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "148639778",
+   "title": "Guidelines to manage an ALC Chapter",
+   "space": "COMDEV",
+   "url": "https://cwiki.apache.org/confluence/spaces/COMDEV/pages/148639778/Guidelines+to+manage+an+ALC+Chapter",
+   "versionsTotal": 9,
+   "d1": {
+    "v0": 9,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 9,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "57901455",
+   "title": "Coding Guidelines",
+   "space": "IGNITE",
+   "url": "https://cwiki.apache.org/confluence/spaces/IGNITE/pages/57901455/Coding+Guidelines",
+   "versionsTotal": 34,
+   "d1": {
+    "v0": 34,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 34,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "109454613",
+   "title": "Distribution Guidelines",
+   "space": "INCUBATOR",
+   "url": "https://cwiki.apache.org/confluence/spaces/INCUBATOR/pages/109454613/Distribution+Guidelines",
+   "versionsTotal": 26,
+   "d1": {
+    "v0": 26,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 26,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "147427108",
+   "title": "Development Guidelines",
+   "space": "IGNITE",
+   "url": "https://cwiki.apache.org/confluence/spaces/IGNITE/pages/147427108/Development+Guidelines",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "66854570",
+   "title": "API Guidelines",
+   "space": "TC",
+   "url": "https://cwiki.apache.org/confluence/spaces/TC/pages/66854570/API+Guidelines",
+   "versionsTotal": 27,
+   "d1": {
+    "v0": 27,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 27,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "61328915",
+   "title": "Contribution Guidelines",
+   "space": "MADLIB",
+   "url": "https://cwiki.apache.org/confluence/spaces/MADLIB/pages/61328915/Contribution+Guidelines",
+   "versionsTotal": 13,
+   "d1": {
+    "v0": 13,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 13,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "123900561",
+   "title": "Javadoc Guidelines",
+   "space": "SHARDINGSPHERE",
+   "url": "https://cwiki.apache.org/confluence/spaces/SHARDINGSPHERE/pages/123900561/Javadoc+Guidelines",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "71542",
+   "title": "Coding Guidelines",
+   "space": "CXF",
+   "url": "https://cwiki.apache.org/confluence/spaces/CXF/pages/71542/Coding+Guidelines",
+   "versionsTotal": 6,
+   "d1": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "57311462",
+   "title": "JIRA Guidelines",
+   "space": "GEODE",
+   "url": "https://cwiki.apache.org/confluence/spaces/GEODE/pages/57311462/JIRA+Guidelines",
+   "versionsTotal": 4,
+   "d1": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "65865057",
+   "title": "Coding guidelines",
+   "space": "JUNEAU",
+   "url": "https://cwiki.apache.org/confluence/spaces/JUNEAU/pages/65865057/Coding+guidelines",
+   "versionsTotal": 13,
+   "d1": {
+    "v0": 13,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 13,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "65871593",
+   "title": "Versioning guidelines",
+   "space": "JUNEAU",
+   "url": "https://cwiki.apache.org/confluence/spaces/JUNEAU/pages/65871593/Versioning+guidelines",
+   "versionsTotal": 12,
+   "d1": {
+    "v0": 12,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 12,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "68188",
+   "title": "Developer guidelines",
+   "space": "WICKET",
+   "url": "https://cwiki.apache.org/confluence/spaces/WICKET/pages/68188/Developer+guidelines",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "106795",
+   "title": "Developer Guidelines",
+   "space": "VCL",
+   "url": "https://cwiki.apache.org/confluence/spaces/VCL/pages/106795/Developer+Guidelines",
+   "versionsTotal": 7,
+   "d1": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "19527",
+   "title": "Project Guidelines",
+   "space": "GMOxDEV",
+   "url": "https://cwiki.apache.org/confluence/spaces/GMOxDEV/pages/19527/Project+Guidelines",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "30745844",
+   "title": "Conventions & Guidelines",
+   "space": "CLOUDSTACK",
+   "url": "https://cwiki.apache.org/confluence/spaces/CLOUDSTACK/pages/30745844/Conventions+Guidelines",
+   "versionsTotal": 7,
+   "d1": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "30746283",
+   "title": "IRC Guidelines",
+   "space": "CLOUDSTACK",
+   "url": "https://cwiki.apache.org/confluence/spaces/CLOUDSTACK/pages/30746283/IRC+Guidelines",
+   "versionsTotal": 4,
+   "d1": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "30755401",
+   "title": "Trademark Guidelines",
+   "space": "CLOUDSTACK",
+   "url": "https://cwiki.apache.org/confluence/spaces/CLOUDSTACK/pages/30755401/Trademark+Guidelines",
+   "versionsTotal": 14,
+   "d1": {
+    "v0": 14,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 14,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "31825164",
+   "title": "Packaging Guidelines",
+   "space": "BIGTOP",
+   "url": "https://cwiki.apache.org/confluence/spaces/BIGTOP/pages/31825164/Packaging+Guidelines",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "30746285",
+   "title": "Wiki Guidelines",
+   "space": "CLOUDSTACK",
+   "url": "https://cwiki.apache.org/confluence/spaces/CLOUDSTACK/pages/30746285/Wiki+Guidelines",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "27822472",
+   "title": "Coding Guidelines",
+   "space": "LUCENENET",
+   "url": "https://cwiki.apache.org/confluence/spaces/LUCENENET/pages/27822472/Coding+Guidelines",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "217388478",
+   "title": "Board report guidelines",
+   "space": "SLING",
+   "url": "https://cwiki.apache.org/confluence/spaces/SLING/pages/217388478/Board+report+guidelines",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "109454598",
+   "title": "Default Project Guidelines",
+   "space": "INCUBATOR",
+   "url": "https://cwiki.apache.org/confluence/spaces/INCUBATOR/pages/109454598/Default+Project+Guidelines",
+   "versionsTotal": 9,
+   "d1": {
+    "v0": 9,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 9,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "345377317",
+   "title": "[PROPOSAL] Basic Apache KIE Guidelines",
+   "space": "KIE",
+   "url": "https://cwiki.apache.org/confluence/spaces/KIE/pages/345377317/PROPOSAL+Basic+Apache+KIE+Guidelines",
+   "versionsTotal": 18,
+   "d1": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "74684324",
+   "title": "New release guidelines",
+   "space": "JUNEAU",
+   "url": "https://cwiki.apache.org/confluence/spaces/JUNEAU/pages/74684324/New+release+guidelines",
+   "versionsTotal": 26,
+   "d1": {
+    "v0": 26,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 26,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "217393104",
+   "title": "Java Logging Guidelines",
+   "space": "IGNITE",
+   "url": "https://cwiki.apache.org/confluence/spaces/IGNITE/pages/217393104/Java+Logging+Guidelines",
+   "versionsTotal": 9,
+   "d1": {
+    "v0": 9,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 9,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "255070785",
+   "title": "Contribution and Style Guidelines",
+   "space": "GUAC",
+   "url": "https://cwiki.apache.org/confluence/spaces/GUAC/pages/255070785/Contribution+and+Style+Guidelines",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "184616601",
+   "title": "Security guidelines for project committers",
+   "space": "general",
+   "url": "https://cwiki.apache.org/confluence/spaces/general/pages/184616601/Security+guidelines+for+project+committers",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "177048101",
+   "title": "Bug Writing Guidelines",
+   "space": "SPAMASSASSIN",
+   "url": "https://cwiki.apache.org/confluence/spaces/SPAMASSASSIN/pages/177048101/Bug+Writing+Guidelines",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "135862831",
+   "title": "Commit Process Guidelines",
+   "space": "LUCENE",
+   "url": "https://cwiki.apache.org/confluence/spaces/LUCENE/pages/135862831/Commit+Process+Guidelines",
+   "versionsTotal": 12,
+   "d1": {
+    "v0": 12,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 12,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "115511920",
+   "title": "Guidelines for Cluster Management service",
+   "space": "GEODE",
+   "url": "https://cwiki.apache.org/confluence/spaces/GEODE/pages/115511920/Guidelines+for+Cluster+Management+service",
+   "versionsTotal": 18,
+   "d1": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "65863909",
+   "title": "Community Guidelines [ARCHIVED]",
+   "space": "AIRFLOW",
+   "url": "https://cwiki.apache.org/confluence/spaces/AIRFLOW/pages/65863909/Community+Guidelines+ARCHIVED",
+   "versionsTotal": 6,
+   "d1": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "50858033",
+   "title": "Apache Flink development guidelines",
+   "space": "FLINK",
+   "url": "https://cwiki.apache.org/confluence/spaces/FLINK/pages/50858033/Apache+Flink+development+guidelines",
+   "versionsTotal": 4,
+   "d1": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "75973707",
+   "title": "Bug Priority Guidelines",
+   "space": "NETBEANS",
+   "url": "https://cwiki.apache.org/confluence/spaces/NETBEANS/pages/75973707/Bug+Priority+Guidelines",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "118164793",
+   "title": "Submarine Release Guidelines",
+   "space": "HADOOP",
+   "url": "https://cwiki.apache.org/confluence/spaces/HADOOP/pages/118164793/Submarine+Release+Guidelines",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "138021662",
+   "title": "Guidelines to organise ALC Event",
+   "space": "COMDEV",
+   "url": "https://cwiki.apache.org/confluence/spaces/COMDEV/pages/138021662/Guidelines+to+organise+ALC+Event",
+   "versionsTotal": 5,
+   "d1": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "141724809",
+   "title": "Dependency Management Guidelines",
+   "space": "STREAMPIPES",
+   "url": "https://cwiki.apache.org/confluence/spaces/STREAMPIPES/pages/141724809/Dependency+Management+Guidelines",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "57903808",
+   "title": "Social Media Guidelines",
+   "space": "GEODE",
+   "url": "https://cwiki.apache.org/confluence/spaces/GEODE/pages/57903808/Social+Media+Guidelines",
+   "versionsTotal": 8,
+   "d1": {
+    "v0": 8,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 8,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "123900577",
+   "title": "Javadoc Guidelines (Proposed)",
+   "space": "IGNITE",
+   "url": "https://cwiki.apache.org/confluence/spaces/IGNITE/pages/123900577/Javadoc+Guidelines+Proposed",
+   "versionsTotal": 5,
+   "d1": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "120738005",
+   "title": "Draft moderation guidelines",
+   "space": "EDI",
+   "url": "https://cwiki.apache.org/confluence/spaces/EDI/pages/120738005/Draft+moderation+guidelines",
+   "versionsTotal": 9,
+   "d1": {
+    "v0": 9,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 9,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "67633492",
+   "title": "Guidelines For Using JIRA",
+   "space": "OFBIZ",
+   "url": "https://cwiki.apache.org/confluence/spaces/OFBIZ/pages/67633492/Guidelines+For+Using+JIRA",
+   "versionsTotal": 4,
+   "d1": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "55155268",
+   "title": "Guidelines for Use of Social Media",
+   "space": "OFBIZ",
+   "url": "https://cwiki.apache.org/confluence/spaces/OFBIZ/pages/55155268/Guidelines+for+Use+of+Social+Media",
+   "versionsTotal": 33,
+   "d1": {
+    "v0": 33,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 33,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "255068881",
+   "title": "Minimum JDK build and run policy",
+   "space": "NETBEANS",
+   "url": "https://cwiki.apache.org/confluence/spaces/NETBEANS/pages/255068881/Minimum+JDK+build+and+run+policy",
+   "versionsTotal": 8,
+   "d1": {
+    "v0": 2,
+    "edits": 6,
+    "minor": 0,
+    "reviewAgain": 3,
+    "follow": 3,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 6,
+    "minor": 0,
+    "reviewAgain": 3,
+    "follow": 3,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "383191454",
+   "title": "Policy for Inactive Committers",
+   "space": "NIFI",
+   "url": "https://cwiki.apache.org/confluence/spaces/NIFI/pages/383191454/Policy+for+Inactive+Committers",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "372214303",
+   "title": "JDK Version Support Policy",
+   "space": "CASSANDRA",
+   "url": "https://cwiki.apache.org/confluence/spaces/CASSANDRA/pages/372214303/JDK+Version+Support+Policy",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "51286",
+   "title": "WS-Policy",
+   "space": "CXF20DOC",
+   "url": "https://cwiki.apache.org/confluence/spaces/CXF20DOC/pages/51286/WS-Policy",
+   "versionsTotal": 7,
+   "d1": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "61928",
+   "title": "Configuration and Policy",
+   "space": "WS",
+   "url": "https://cwiki.apache.org/confluence/spaces/WS/pages/61928/Configuration+and+Policy",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "107256",
+   "title": "Privacy Policy",
+   "space": "CXF",
+   "url": "https://cwiki.apache.org/confluence/spaces/CXF/pages/107256/Privacy+Policy",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "106475",
+   "title": "Privacy Policy",
+   "space": "NMS",
+   "url": "https://cwiki.apache.org/confluence/spaces/NMS/pages/106475/Privacy+Policy",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "106525",
+   "title": "Privacy Policy",
+   "space": "openjpa",
+   "url": "https://cwiki.apache.org/confluence/spaces/openjpa/pages/106525/Privacy+Policy",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "111603",
+   "title": "Privacy Policy",
+   "space": "SM",
+   "url": "https://cwiki.apache.org/confluence/spaces/SM/pages/111603/Privacy+Policy",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "107903",
+   "title": "Privacy Policy",
+   "space": "OPENEJB",
+   "url": "https://cwiki.apache.org/confluence/spaces/OPENEJB/pages/107903/Privacy+Policy",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "106476",
+   "title": "Privacy Policy",
+   "space": "AMQCPP",
+   "url": "https://cwiki.apache.org/confluence/spaces/AMQCPP/pages/106476/Privacy+Policy",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "105876",
+   "title": "Privacy Policy",
+   "space": "DIRxSITE",
+   "url": "https://cwiki.apache.org/confluence/spaces/DIRxSITE/pages/105876/Privacy+Policy",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "106474",
+   "title": "Privacy Policy",
+   "space": "CAMEL",
+   "url": "https://cwiki.apache.org/confluence/spaces/CAMEL/pages/106474/Privacy+Policy",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "14814654",
+   "title": "Privacy Policy",
+   "space": "BeanValidation",
+   "url": "https://cwiki.apache.org/confluence/spaces/BeanValidation/pages/14814654/Privacy+Policy",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "30759834",
+   "title": "Privacy Policy",
+   "space": "KNOX",
+   "url": "https://cwiki.apache.org/confluence/spaces/KNOX/pages/30759834/Privacy+Policy",
+   "versionsTotal": 7,
+   "d1": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "25201249",
+   "title": "Privacy Policy",
+   "space": "KARAFxGUIDE",
+   "url": "https://cwiki.apache.org/confluence/spaces/KARAFxGUIDE/pages/25201249/Privacy+Policy",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "23331525",
+   "title": "Privacy Policy",
+   "space": "KARAF",
+   "url": "https://cwiki.apache.org/confluence/spaces/KARAF/pages/23331525/Privacy+Policy",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "50857606",
+   "title": "Commit policy",
+   "space": "Corinthia",
+   "url": "https://cwiki.apache.org/confluence/spaces/Corinthia/pages/50857606/Commit+policy",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "39620533",
+   "title": "Version number policy",
+   "space": "MAVEN",
+   "url": "https://cwiki.apache.org/confluence/spaces/MAVEN/pages/39620533/Version+number+policy",
+   "versionsTotal": 4,
+   "d1": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "67641066",
+   "title": "Release and Support Policy",
+   "space": "MYNEWT",
+   "url": "https://cwiki.apache.org/confluence/spaces/MYNEWT/pages/67641066/Release+and+Support+Policy",
+   "versionsTotal": 18,
+   "d1": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "51812862",
+   "title": "Detailed pTLP policy document",
+   "space": "COMDEV",
+   "url": "https://cwiki.apache.org/confluence/spaces/COMDEV/pages/51812862/Detailed+pTLP+policy+document",
+   "versionsTotal": 14,
+   "d1": {
+    "v0": 14,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 14,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "39620467",
+   "title": "Spark Versioning Policy",
+   "space": "SPARK",
+   "url": "https://cwiki.apache.org/confluence/spaces/SPARK/pages/39620467/Spark+Versioning+Policy",
+   "versionsTotal": 7,
+   "d1": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "55076",
+   "title": "OpenJPA Release Policy",
+   "space": "openjpa",
+   "url": "https://cwiki.apache.org/confluence/spaces/openjpa/pages/55076/OpenJPA+Release+Policy",
+   "versionsTotal": 6,
+   "d1": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "54849",
+   "title": "Kerberos and Unlimited Strength Policy",
+   "space": "DIRxSRVx10",
+   "url": "https://cwiki.apache.org/confluence/spaces/DIRxSRVx10/pages/54849/Kerberos+and+Unlimited+Strength+Policy",
+   "versionsTotal": 6,
+   "d1": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "106759",
+   "title": "Geronimo Privacy Policy",
+   "space": "GMOxPMGT",
+   "url": "https://cwiki.apache.org/confluence/spaces/GMOxPMGT/pages/106759/Geronimo+Privacy+Policy",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "32715",
+   "title": "Account and Password Policy Management",
+   "space": "DIRxSRVx11",
+   "url": "https://cwiki.apache.org/confluence/spaces/DIRxSRVx11/pages/32715/Account+and+Password+Policy+Management",
+   "versionsTotal": 16,
+   "d1": {
+    "v0": 16,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 16,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "23332372",
+   "title": "Nuvem Privacy Policy",
+   "space": "NUVEM",
+   "url": "https://cwiki.apache.org/confluence/spaces/NUVEM/pages/23332372/Nuvem+Privacy+Policy",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "23338803",
+   "title": "Provisional OSGi API Policy",
+   "space": "FELIX",
+   "url": "https://cwiki.apache.org/confluence/spaces/FELIX/pages/23338803/Provisional+OSGi+API+Policy",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "40512933",
+   "title": "Topology Policy Separation",
+   "space": "KNOX",
+   "url": "https://cwiki.apache.org/confluence/spaces/KNOX/pages/40512933/Topology+Policy+Separation",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "50857681",
+   "title": "REST APIs for Policy Management",
+   "space": "RANGER",
+   "url": "https://cwiki.apache.org/confluence/spaces/RANGER/pages/50857681/REST+APIs+for+Policy+Management",
+   "versionsTotal": 16,
+   "d1": {
+    "v0": 16,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 16,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "61311798",
+   "title": "Tag based policy requirements",
+   "space": "RANGER",
+   "url": "https://cwiki.apache.org/confluence/spaces/RANGER/pages/61311798/Tag+based+policy+requirements",
+   "versionsTotal": 5,
+   "d1": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "34491",
+   "title": "WS-Policy Framework",
+   "space": "CXF",
+   "url": "https://cwiki.apache.org/confluence/spaces/CXF/pages/34491/WS-Policy+Framework",
+   "versionsTotal": 12,
+   "d1": {
+    "v0": 12,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 12,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "51291",
+   "title": "WS-Policy Framework Overview",
+   "space": "CXF20DOC",
+   "url": "https://cwiki.apache.org/confluence/spaces/CXF20DOC/pages/51291/WS-Policy+Framework+Overview",
+   "versionsTotal": 18,
+   "d1": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "9798359",
+   "title": "Repository - Upload policy",
+   "space": "MAVENOLD",
+   "url": "https://cwiki.apache.org/confluence/spaces/MAVENOLD/pages/9798359/Repository+-+Upload+policy",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "27825307",
+   "title": "website-privacy-policy-draft",
+   "space": "OOOUSERS",
+   "url": "https://cwiki.apache.org/confluence/spaces/OOOUSERS/pages/27825307/website-privacy-policy-draft",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "27850062",
+   "title": "(Draft)List Conduct Policy",
+   "space": "OOOUSERS",
+   "url": "https://cwiki.apache.org/confluence/spaces/OOOUSERS/pages/27850062/Draft+List+Conduct+Policy",
+   "versionsTotal": 4,
+   "d1": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "57905251",
+   "title": "Committer Git Policy",
+   "space": "COUCHDB",
+   "url": "https://cwiki.apache.org/confluence/spaces/COUCHDB/pages/57905251/Committer+Git+Policy",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "235836201",
+   "title": "Fineract(R) Trademarks Usage and Policy",
+   "space": "FINERACT",
+   "url": "https://cwiki.apache.org/confluence/spaces/FINERACT/pages/235836201/Fineract+R+Trademarks+Usage+and+Policy",
+   "versionsTotal": 6,
+   "d1": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "211881960",
+   "title": "DSIP-009: Support Row Policy",
+   "space": "DORIS",
+   "url": "https://cwiki.apache.org/confluence/spaces/DORIS/pages/211881960/DSIP-009+Support+Row+Policy",
+   "versionsTotal": 7,
+   "d1": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 7,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "141724251",
+   "title": "Funding policy for external and smaller events",
+   "space": "TAC",
+   "url": "https://cwiki.apache.org/confluence/spaces/TAC/pages/141724251/Funding+policy+for+external+and+smaller+events",
+   "versionsTotal": 10,
+   "d1": {
+    "v0": 10,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 10,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "73637960",
+   "title": "KIP-201: Rationalising Policy interfaces",
+   "space": "KAFKA",
+   "url": "https://cwiki.apache.org/confluence/spaces/KAFKA/pages/73637960/KIP-201+Rationalising+Policy+interfaces",
+   "versionsTotal": 25,
+   "d1": {
+    "v0": 25,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 25,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "67637027",
+   "title": "KIP-108: Create Topic Policy",
+   "space": "KAFKA",
+   "url": "https://cwiki.apache.org/confluence/spaces/KAFKA/pages/67637027/KIP-108+Create+Topic+Policy",
+   "versionsTotal": 16,
+   "d1": {
+    "v0": 16,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 16,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "66851650",
+   "title": "Ranger - DGI Hive Prohibition Policy",
+   "space": "RANGER",
+   "url": "https://cwiki.apache.org/confluence/spaces/RANGER/pages/66851650/Ranger+-+DGI+Hive+Prohibition+Policy",
+   "versionsTotal": 14,
+   "d1": {
+    "v0": 14,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 14,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "54837",
+   "title": "Top Level Pom Management Policy",
+   "space": "DIRxDEV",
+   "url": "https://cwiki.apache.org/confluence/spaces/DIRxDEV/pages/54837/Top+Level+Pom+Management+Policy",
+   "versionsTotal": 12,
+   "d1": {
+    "v0": 12,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 12,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "55264",
+   "title": "5.4.2. Kerberos and Unlimited Strength Policy",
+   "space": "DIRxSRVx11",
+   "url": "https://cwiki.apache.org/confluence/spaces/DIRxSRVx11/pages/55264/5.4.2.+Kerberos+and+Unlimited+Strength+Policy",
+   "versionsTotal": 6,
+   "d1": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "27838786",
+   "title": "Using WS-Policy in CXF projects",
+   "space": "CXF",
+   "url": "https://cwiki.apache.org/confluence/spaces/CXF/pages/27838786/Using+WS-Policy+in+CXF+projects",
+   "versionsTotal": 10,
+   "d1": {
+    "v0": 10,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 10,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "45875313",
+   "title": "Release Procedure",
+   "space": "COUCHDB",
+   "url": "https://cwiki.apache.org/confluence/spaces/COUCHDB/pages/45875313/Release+Procedure",
+   "versionsTotal": 35,
+   "d1": {
+    "v0": 34,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 34,
+    "edits": 1,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 0,
+    "endState": "pending"
+   }
+  },
+  {
+   "id": "30147363",
+   "title": "Security response procedure",
+   "space": "CLOUDSTACK",
+   "url": "https://cwiki.apache.org/confluence/spaces/CLOUDSTACK/pages/30147363/Security+response+procedure",
+   "versionsTotal": 37,
+   "d1": {
+    "v0": 26,
+    "edits": 11,
+    "minor": 0,
+    "reviewAgain": 4,
+    "follow": 7,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 26,
+    "edits": 11,
+    "minor": 0,
+    "reviewAgain": 4,
+    "follow": 7,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "30738117",
+   "title": "Release Procedure",
+   "space": "CLOUDSTACK",
+   "url": "https://cwiki.apache.org/confluence/spaces/CLOUDSTACK/pages/30738117/Release+Procedure",
+   "versionsTotal": 72,
+   "d1": {
+    "v0": 72,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 72,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "199537944",
+   "title": "steve voting procedure",
+   "space": "CASSANDRA",
+   "url": "https://cwiki.apache.org/confluence/spaces/CASSANDRA/pages/199537944/steve+voting+procedure",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "120732129",
+   "title": "Release Procedure",
+   "space": "MYFACES2",
+   "url": "https://cwiki.apache.org/confluence/spaces/MYFACES2/pages/120732129/Release+Procedure",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "35659",
+   "title": "Release Procedure",
+   "space": "XB",
+   "url": "https://cwiki.apache.org/confluence/spaces/XB/pages/35659/Release+Procedure",
+   "versionsTotal": 18,
+   "d1": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 18,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "109457430",
+   "title": "UserALE.js Release Management Procedure",
+   "space": "FLAGON",
+   "url": "https://cwiki.apache.org/confluence/spaces/FLAGON/pages/109457430/UserALE.js+Release+Management+Procedure",
+   "versionsTotal": 28,
+   "d1": {
+    "v0": 28,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 28,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "173087778",
+   "title": "Cluster Query Procedure",
+   "space": "IOTDB",
+   "url": "https://cwiki.apache.org/confluence/spaces/IOTDB/pages/173087778/Cluster+Query+Procedure",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "67638537",
+   "title": "UserALE.js Release Management Procedure",
+   "space": "SENSSOFT",
+   "url": "https://cwiki.apache.org/confluence/spaces/SENSSOFT/pages/67638537/UserALE.js+Release+Management+Procedure",
+   "versionsTotal": 40,
+   "d1": {
+    "v0": 40,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 40,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "30737806",
+   "title": "CloudStack 4.0 test procedure",
+   "space": "CLOUDSTACK",
+   "url": "https://cwiki.apache.org/confluence/spaces/CLOUDSTACK/pages/30737806/CloudStack+4.0+test+procedure",
+   "versionsTotal": 77,
+   "d1": {
+    "v0": 77,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 77,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "31819006",
+   "title": "Release test procedure",
+   "space": "CLOUDSTACK",
+   "url": "https://cwiki.apache.org/confluence/spaces/CLOUDSTACK/pages/31819006/Release+test+procedure",
+   "versionsTotal": 21,
+   "d1": {
+    "v0": 21,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 21,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "34023899",
+   "title": "CloudMonkey Release Procedure",
+   "space": "CLOUDSTACK",
+   "url": "https://cwiki.apache.org/confluence/spaces/CLOUDSTACK/pages/34023899/CloudMonkey+Release+Procedure",
+   "versionsTotal": 9,
+   "d1": {
+    "v0": 9,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 9,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "40510426",
+   "title": "CloudMonkey Release test procedure",
+   "space": "CLOUDSTACK",
+   "url": "https://cwiki.apache.org/confluence/spaces/CLOUDSTACK/pages/40510426/CloudMonkey+Release+test+procedure",
+   "versionsTotal": 10,
+   "d1": {
+    "v0": 10,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 10,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "34021324",
+   "title": "CloudMonkey testing procedure",
+   "space": "CLOUDSTACK",
+   "url": "https://cwiki.apache.org/confluence/spaces/CLOUDSTACK/pages/34021324/CloudMonkey+testing+procedure",
+   "versionsTotal": 4,
+   "d1": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "61339038",
+   "title": "SQL Stored Procedure",
+   "space": "CAMEL",
+   "url": "https://cwiki.apache.org/confluence/spaces/CAMEL/pages/61339038/SQL+Stored+Procedure",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "307137092",
+   "title": "PIP-22: Introduce repair metastore procedure",
+   "space": "PAIMON",
+   "url": "https://cwiki.apache.org/confluence/spaces/PAIMON/pages/307137092/PIP-22+Introduce+repair+metastore+procedure",
+   "versionsTotal": 5,
+   "d1": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "296291016",
+   "title": "PIP-18: Introduce clone Action and Procedure",
+   "space": "PAIMON",
+   "url": "https://cwiki.apache.org/confluence/spaces/PAIMON/pages/296291016/PIP-18+Introduce+clone+Action+and+Procedure",
+   "versionsTotal": 21,
+   "d1": {
+    "v0": 21,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 21,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "255069631",
+   "title": "FLIP-311: Support Call Stored Procedure",
+   "space": "FLINK",
+   "url": "https://cwiki.apache.org/confluence/spaces/FLINK/pages/255069631/FLIP-311+Support+Call+Stored+Procedure",
+   "versionsTotal": 22,
+   "d1": {
+    "v0": 22,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 22,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "41813676",
+   "title": "Procedure to Replace realhostip.com with Your Own Domain Name",
+   "space": "CLOUDSTACK",
+   "url": "https://cwiki.apache.org/confluence/spaces/CLOUDSTACK/pages/41813676/Procedure+to+Replace+realhostip.com+with+Your+Own+Domain+Name",
+   "versionsTotal": 16,
+   "d1": {
+    "v0": 16,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 16,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "44302634",
+   "title": "Committing code from review board procedure.",
+   "space": "CLOUDSTACK",
+   "url": "https://cwiki.apache.org/confluence/spaces/CLOUDSTACK/pages/44302634/Committing+code+from+review+board+procedure.",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "255070781",
+   "title": "Release procedures",
+   "space": "GUAC",
+   "url": "https://cwiki.apache.org/confluence/spaces/GUAC/pages/255070781/Release+procedures",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "53588",
+   "title": "Stored Procedures",
+   "space": "DIRxSRVx10",
+   "url": "https://cwiki.apache.org/confluence/spaces/DIRxSRVx10/pages/53588/Stored+Procedures",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "9798360",
+   "title": "Development Procedures",
+   "space": "MAVENOLD",
+   "url": "https://cwiki.apache.org/confluence/spaces/MAVENOLD/pages/9798360/Development+Procedures",
+   "versionsTotal": 12,
+   "d1": {
+    "v0": 12,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 12,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "55291",
+   "title": "8.1. Stored Procedures",
+   "space": "DIRxSRVx11",
+   "url": "https://cwiki.apache.org/confluence/spaces/DIRxSRVx11/pages/55291/8.1.+Stored+Procedures",
+   "versionsTotal": 23,
+   "d1": {
+    "v0": 23,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 23,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "102532",
+   "title": "8. Triggers & Stored Procedures",
+   "space": "DIRxSRVx11",
+   "url": "https://cwiki.apache.org/confluence/spaces/DIRxSRVx11/pages/102532/8.+Triggers+Stored+Procedures",
+   "versionsTotal": 184,
+   "d1": {
+    "v0": 184,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 184,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "116844",
+   "title": "VCL Release Procedures",
+   "space": "VCL",
+   "url": "https://cwiki.apache.org/confluence/spaces/VCL/pages/116844/VCL+Release+Procedures",
+   "versionsTotal": 36,
+   "d1": {
+    "v0": 36,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 36,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "23332436",
+   "title": "Pre-Release Test Procedures",
+   "space": "VCL",
+   "url": "https://cwiki.apache.org/confluence/spaces/VCL/pages/23332436/Pre-Release+Test+Procedures",
+   "versionsTotal": 8,
+   "d1": {
+    "v0": 8,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 8,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "62861",
+   "title": "LDAP Stored Procedures and Triggers in ApacheDS",
+   "space": "directory",
+   "url": "https://cwiki.apache.org/confluence/spaces/directory/pages/62861/LDAP+Stored+Procedures+and+Triggers+in+ApacheDS",
+   "versionsTotal": 5,
+   "d1": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 5,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "32670",
+   "title": "LDAP Stored Procedures and Triggers arrive in ApacheDS",
+   "space": "directory",
+   "url": "https://cwiki.apache.org/confluence/spaces/directory/pages/32670/LDAP+Stored+Procedures+and+Triggers+arrive+in+ApacheDS",
+   "versionsTotal": 6,
+   "d1": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 6,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "278465406",
+   "title": "FLIP-387: Support named parameters for functions and call procedures",
+   "space": "FLINK",
+   "url": "https://cwiki.apache.org/confluence/spaces/FLINK/pages/278465406/FLIP-387+Support+named+parameters+for+functions+and+call+procedures",
+   "versionsTotal": 38,
+   "d1": {
+    "v0": 38,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 38,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "120733597",
+   "title": "Tuscany TuscanyJava DAS Java Overview RDBDAS Java User Guide Stored Procedures",
+   "space": "WS2",
+   "url": "https://cwiki.apache.org/confluence/spaces/WS2/pages/120733597/Tuscany+TuscanyJava+DAS+Java+Overview+RDBDAS+Java+User+Guide+Stored+Procedures",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "158863606",
+   "title": "Cassandra Project Governance",
+   "space": "CASSANDRA",
+   "url": "https://cwiki.apache.org/confluence/spaces/CASSANDRA/pages/158863606/Cassandra+Project+Governance",
+   "versionsTotal": 21,
+   "d1": {
+    "v0": 18,
+    "edits": 3,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 2,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 18,
+    "edits": 3,
+    "minor": 0,
+    "reviewAgain": 1,
+    "follow": 2,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "399278777",
+   "title": "IPMC Governance",
+   "space": "INCUBATOR",
+   "url": "https://cwiki.apache.org/confluence/spaces/INCUBATOR/pages/399278777/IPMC+Governance",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "399278663",
+   "title": "Governance Patterns",
+   "space": "INCUBATOR",
+   "url": "https://cwiki.apache.org/confluence/spaces/INCUBATOR/pages/399278663/Governance+Patterns",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "388893254",
+   "title": "Governance in Practice",
+   "space": "INCUBATOR",
+   "url": "https://cwiki.apache.org/confluence/spaces/INCUBATOR/pages/388893254/Governance+in+Practice",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "399278775",
+   "title": "Podling Governance Patterns",
+   "space": "INCUBATOR",
+   "url": "https://cwiki.apache.org/confluence/spaces/INCUBATOR/pages/399278775/Podling+Governance+Patterns",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "399278747",
+   "title": "Community and Governance Growth",
+   "space": "INCUBATOR",
+   "url": "https://cwiki.apache.org/confluence/spaces/INCUBATOR/pages/399278747/Community+and+Governance+Growth",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "392039229",
+   "title": "Why Governance Matters",
+   "space": "INCUBATOR",
+   "url": "https://cwiki.apache.org/confluence/spaces/INCUBATOR/pages/392039229/Why+Governance+Matters",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "372214307",
+   "title": "Project Governance and Operations",
+   "space": "CASSANDRA",
+   "url": "https://cwiki.apache.org/confluence/spaces/CASSANDRA/pages/372214307/Project+Governance+and+Operations",
+   "versionsTotal": 1,
+   "d1": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 1,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "173085879",
+   "title": "Project Governance",
+   "space": "OZONE",
+   "url": "https://cwiki.apache.org/confluence/spaces/OZONE/pages/173085879/Project+Governance",
+   "versionsTotal": 2,
+   "d1": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 2,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "70257301",
+   "title": "Open Metadata and Governance",
+   "space": "ATLAS",
+   "url": "https://cwiki.apache.org/confluence/spaces/ATLAS/pages/70257301/Open+Metadata+and+Governance",
+   "versionsTotal": 20,
+   "d1": {
+    "v0": 20,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 20,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "69410017",
+   "title": "Area 4 - Governance",
+   "space": "ATLAS",
+   "url": "https://cwiki.apache.org/confluence/spaces/ATLAS/pages/69410017/Area+4+-+Governance",
+   "versionsTotal": 14,
+   "d1": {
+    "v0": 14,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 14,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "73635849",
+   "title": "Governance Program OMAS",
+   "space": "ATLAS",
+   "url": "https://cwiki.apache.org/confluence/spaces/ATLAS/pages/73635849/Governance+Program+OMAS",
+   "versionsTotal": 3,
+   "d1": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 3,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "73635820",
+   "title": "Governance Engine OMAS",
+   "space": "ATLAS",
+   "url": "https://cwiki.apache.org/confluence/spaces/ATLAS/pages/73635820/Governance+Engine+OMAS",
+   "versionsTotal": 4,
+   "d1": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 4,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "70258801",
+   "title": "Governance Action Framework (GAF)",
+   "space": "ATLAS",
+   "url": "https://cwiki.apache.org/confluence/spaces/ATLAS/pages/70258801/Governance+Action+Framework+GAF",
+   "versionsTotal": 8,
+   "d1": {
+    "v0": 8,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 8,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "73630314",
+   "title": "GaianDB as a virtualizer with governance enforcement",
+   "space": "ATLAS",
+   "url": "https://cwiki.apache.org/confluence/spaces/ATLAS/pages/73630314/GaianDB+as+a+virtualizer+with+governance+enforcement",
+   "versionsTotal": 12,
+   "d1": {
+    "v0": 12,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 12,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  },
+  {
+   "id": "73633828",
+   "title": "Integrating into the Open Metadata and Governance Ecosystem",
+   "space": "ATLAS",
+   "url": "https://cwiki.apache.org/confluence/spaces/ATLAS/pages/73633828/Integrating+into+the+Open+Metadata+and+Governance+Ecosystem",
+   "versionsTotal": 13,
+   "d1": {
+    "v0": 13,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   },
+   "d3": {
+    "v0": 13,
+    "edits": 0,
+    "minor": 0,
+    "reviewAgain": 0,
+    "follow": 0,
+    "endState": "approved"
+   }
+  }
+ ]
+}

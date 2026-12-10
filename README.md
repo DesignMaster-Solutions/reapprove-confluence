@@ -148,6 +148,16 @@ Once a round completes, its closed rows no longer qualify for the scheduled unan
 
 [Try this decision flow on a test page](https://marketplace.atlassian.com/apps/3231212993/reapprove-for-confluence). Requests create real page comments and mentions; notification delivery depends on Confluence settings.
 
+## Checked against a year of real Confluence edits
+
+We replayed one year of real page versions from Apache's public Confluence (cwiki.apache.org, read-only REST) through the same rule functions the app runs in production (`buildRows`, `decide`, `afterEdit`, `pageStatus`). We took the 287 pages found by title searches for release process, security policy, code of conduct, bylaws, guidelines, procedure and similar names, treated each one as approved by two reviewers at the version that was current on 10 December 2025, and fed every later version to `afterEdit` in date order, as the page-updated trigger does.
+
+- 25 of the 287 pages changed after that approval, with 95 new versions between 10 December 2025 and 10 December 2026. An approval app that keeps the status after an edit would still show those 25 pages as approved. Reapprove turns each of them to Needs re-approval at the first edit after the approval.
+- Example: CloudStack's [Security response procedure](https://cwiki.apache.org/confluence/spaces/CLOUDSTACK/pages/30147363/Security+response+procedure) was at version 26 on the anchor date and received 11 new versions in the year.
+- A rule that mentions the approvers on every edit would post 95 comments. Reapprove posts 54 when reviewers answer one day after the mention, and 49 when they answer after three days: the other edits land while a round is still unanswered and follow the newest version silently. MiNiFi C++'s Release Helper Guide had 19 edits and 4 review requests.
+
+Limits: the reviewers and their answer times are simulated (1 or 3 days); only the page versions and their timestamps are real. Apache's wiki is Confluence Data Center, not Cloud, and its pages are not formal approvals. Title search is not a random sample. Per-page data: [docs/public-confluence-sample.json](docs/public-confluence-sample.json), measured on 10 December 2026.
+
 ## Where to follow approvals
 
 
