@@ -2,7 +2,7 @@
 
 Reapprove is a Confluence Cloud app by Design Master Solutions. Page approvals are tied to the page version: when someone edits an approved page, the approval stops counting and the same approvers are asked to review the new version. This repository holds the public documentation and is the place to report problems.
 
-Install: https://marketplace.atlassian.com/apps/3231212993/reapprove-for-confluence · 2-minute demo: https://youtu.be/lB8UTtduQe8
+Install: https://marketplace.atlassian.com/apps/3231212993/reapprove-for-confluence · live demo recorded in Confluence Cloud (2:55): https://youtu.be/J9CJ5uLdisw
 
 ## Ask for approval
 
