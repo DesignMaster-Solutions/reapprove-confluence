@@ -52,7 +52,7 @@ If Confluence refuses the page on that click, the panel shows **This page is not
 
 Checked against `validateRequest` in production source `5f24f321` on 23 November 2026. `requestApproval` checks the license, then that the call is on a page, then reads the page, then runs this check, then stores the round and adds the comment. This is not a new click on a customer site.
 
-If an approver has not answered after 3 days, Reapprove adds another comment that @mentions only the approvers still missing, and repeats it every 7 days while the request stays open. Each step is sent once. Reminders stop when the round completes (including one approval under the any-one rule or a rejection under either rule), or when the request is cancelled.
+If an approver has not answered after 3 days, Reapprove adds another comment that @mentions only the approvers still missing, and repeats it every 7 days while the request stays open. Each step is sent once, and it only counts as sent when Confluence accepts the comment: if Confluence refuses it or does not answer, the next daily run sends it again, and the other pages still get theirs that day. Until 13 December 2026 a refused reminder was recorded as sent, so the approver heard nothing until the next step 7 days later; three tests with Confluence answering 503 or dropping the connection keep that from coming back. Reminders stop when the round completes (including one approval under the any-one rule or a rejection under either rule), or when the request is cancelled.
 
 ## Approve or reject
 
