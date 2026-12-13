@@ -158,11 +158,24 @@ We replayed one year of real page versions from Apache's public Confluence (cwik
 
 Limits: the reviewers and their answer times are simulated (1 or 3 days); only the page versions and their timestamps are real. Apache's wiki is Confluence Data Center, not Cloud, and its pages are not formal approvals. Title search is not a random sample. Per-page data: [docs/public-confluence-sample.json](docs/public-confluence-sample.json), measured on 10 December 2026.
 
+## Checked on a long approval history
+
+An auditor who asks "is every procedure signed off?" needs the whole list, not the recent part of it. On 12 December 2026 we ran the app's own resolvers against spaces with more history than one read returns and found three wrong answers. All three are fixed in production.
+
+| Space | Before | Now |
+|---|---|---|
+| A page that needs three approvals, with the third person still pending, at the edge of the read | Approved, 2 of 2 | Left out of the table, which says from which date it counts. It is in the export. |
+| A page that needs a new approval, older than 600 other requests | Missing from the table, no notice | Listed as Needs re-approval |
+| A history of 5,251 decisions | The CSV had 5,000 | The CSV has 5,251, oldest first |
+
+Limits: the rows in these spaces are invented and the Confluence and storage responses are simulated; the resolvers, the storage client and the approval rules are the ones the app runs. No customer space was read. Six tests keep these cases from coming back.
+
 ## Where to follow approvals
 
 
+
 - **On the page:** the dialog shows the **History**: who decided which version, when, and why.
-- **In a space:** the space sidebar has **Approvals**, listing every page with a request, its state, the reviewed version, the last approved version and the current version. A line at the top counts pages by state, starting with what needs action (needs re-approval, rejected, pending). Click a count to list only those pages; click it again, or **Show all**, to see every page. **Export history (CSV)** shows every decision in the space, one line per approver per round (page, version, approver, decision, comment, who asked, when asked and decided, in UTC), ready to paste into a spreadsheet for an audit. Pages you cannot see are left out.
+- **In a space:** the space sidebar has **Approvals**, listing every page with a request, its state, the reviewed version, the last approved version and the current version. A line at the top counts pages by state, starting with what needs action (needs re-approval, rejected, pending). Click a count to list only those pages; click it again, or **Show all**, to see every page. The table covers the newest 2,000 decisions; in a space with more, a notice says from which date it counts. **Export history (CSV)** shows every decision in the space, one line per approver per round (page, version, approver, decision, comment, who asked, when asked and decided, in UTC), ready to paste into a spreadsheet for an audit. Pages you cannot see are left out.
 - **For you:** **Apps > My approvals** lists what waits for your decision, oldest request first, with how many days each one has been waiting.
 
 Pages you cannot see in Confluence stay hidden in these lists, because titles and versions are read with your own permissions.
@@ -174,7 +187,7 @@ Pages you cannot see in Confluence stay hidden in these lists, because titles an
 3. Import the file into your spreadsheet as comma-separated data. If everything appears in one column, select comma as the separator during import.
 4. Compare **Version** with the current page version before treating a past approval as evidence for the current content.
 
-The export includes history across the space, even when you have selected a status count to filter the on-screen table. It contains one row per approver per round, not one row per page. It only includes pages your current Confluence account can read. The current export reads up to 5,000 stored rows; do not treat it as a complete archive for a space above that limit.
+The export includes history across the space, even when you have selected a status count to filter the on-screen table. It contains one row per approver per round, not one row per page. It only includes pages your current Confluence account can read. The export reads the history to its first request, however many rows the space has. If one read fails, the export shows an error instead of a shorter file.
 
 | Decision | How to read it |
 |---|---|
